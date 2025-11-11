@@ -471,6 +471,10 @@ footer{
     text-align: center;
     margin-top: 10px;
   }
+  .limitedoffer{
+    font-size: 5px;
+    display: none;
+  }
 
   .menuItem {
     margin: 10px;
@@ -556,8 +560,15 @@ footer{
     font-size: 16px;
   }
 
-  .gallery {
-    display: none;
+  .gallery{
+  padding: 0;
+  }
+
+ .galleryImg{
+    width: 50px;
+  }
+  .gallerytItem h1{
+    font-size: 10px;
   }
 
   .newSeason {
